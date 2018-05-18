@@ -12,7 +12,7 @@ If you have an older model, please submit the pictures and chip type. I'll try t
 
 In order to implement other / older bluetooth modules, I need to know the ServiceUUID of the module.
 To get it, please do following:
-1. Download the BlueCat app from AppStore: [Link](https://itunes.apple.com/us/app/bluecap/id931219725?mt=8)
+1. Download the BlueCap app from AppStore: [Link](https://itunes.apple.com/us/app/bluecap/id931219725?mt=8)
 2. Get the ServiceUUID (Advertisements -> Service UUIDs)
 3. Submit these information to me. An picture of the module would be helpful too
 4. I'll  prepare an beta build for you for testing
