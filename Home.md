@@ -1,5 +1,15 @@
 Welcome to the xiaoxiangBMS wiki!
 
+# Is it possible to change the bluetooth name
+
+Unfortunately the bluetooth name (Xiaoxiang BMS) is stored on the bluetooth module itself (not BMS)!
+The 2017 bluetooth modules use the TLSR8266 chip. I could not find any informations how to change it. I even think it will be not possible, because the chip is factory (or with special SDK Kit programmer) pre-programmed to be an transparent Bluetooth-UART module with defined name.
+
+One option that might work is to replace the xiaoxiang bms bluetooth module with another one like HC-06. I'm currently working on it. I was able to change the name (AT command: AT+NAMEmyOwnBMS), but must find a way to re-program service UUID to match these from original xiaoxiang BMS.
+
+I'll post an guide here as soon i have working solution.
+
+
 # Supported Bluetooth Modules
 
 Currently only the 2017 Bluetooth Module is supported.
