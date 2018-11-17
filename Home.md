@@ -1,5 +1,25 @@
 Welcome to the xiaoxiangBMS wiki!
 
+# Pin protection
+
+The problem is, that the SmartBMS (Xiaoxiang, jiabaida, JBD-SP15S0001, james@lithiumbatterypcb.com or however they are called) does not support PIN protection (at least the boards I was rev-engineering)! They have just an simple interface to exchange data.
+
+The protection layer (PIN) was supposed to be done on the Bluetooth dongle / module.
+
+Now it comes: Before 2018/2017 the BMS was shipped with Bluetooth Dongles which could be programmed. It was possible to change the broadcast name (for example to: myBattery1 instead of Xiaoxiang BMS) and set the PIN!
+But now – to save costs –factory pre-programmed Bluetooth Modules without EEPROM memory are delivered. So, no changes can be done like setting custom name or setting PIN on this Bluetooth dongle!
+
+In my opinion, the only way to fully protect your BMS is to replace the Bluetooth Dongle with another one which can be configured (there are plenty on Aliexpress) like HC-06. But then again, if you get such one, you have to know how to use AT commands over Terminal (like AT+NAMEmyOwnBMS) and set other things like Service UUIDs (if you have the wrong one, the BMS will be not recognized by the Apps).
+So not everyone can do this on his own.
+Maybe if I get enough donations (Paypal: Lukas at Deszynski dot com) I will buy some hardware for testing and write a step-by-step guide how to do this + small software to automate the configuration.
+
+For iOS Apps I will include in next release (v1.1.1) a semi-pin protection.
+I will use for this purpose the BMS Name to store the PIN. When the name is like PIN:xxxxxx – then the iOS user will be asked to enter the PIN in order to manipulate the BMS.
+NOTE: this will work only for iOS App. You will be still able to access the BMS from an Android device until you replace the Bluetooth dongle.
+
+But if you have another Idea or know maybe undocumented command from the BMS to set the password – let me know.
+
+
 # Is it possible to change the bluetooth name
 
 Unfortunately the bluetooth name (Xiaoxiang BMS) is stored on the bluetooth module itself (not BMS)!
